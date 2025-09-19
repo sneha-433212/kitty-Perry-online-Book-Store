@@ -1,0 +1,37 @@
+
+.read-more-btn {
+  background: #16a34a; 
+  color: white;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.read-more-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(6, 95, 55, 0.2);
+}
+
+
+.stats-band {
+  background: #bbf7d0; 
+  color: #064e3b; 
+}
+.stats-band .stat-item {
+  flex: 1 1 160px;
+  padding: 16px;
+}
+.stats-band .stat-value {
+  font-size: 28px;
+  font-weight: 800;
+}
+.stats-band .stat-label {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+
+.testimonial {
+  background: #f0f9ff;
+  transition: transform 0.2s ease;
+}
+.testimonial:hover {
+  transform: translateY(-5px);
+}
