@@ -3,7 +3,7 @@ import { useSelector, useDispatch } from 'react-redux';
 import ProductCard from '../components/ProductCard';
 import { setProducts } from '../redux/productSlice';
 import { mockData } from '../assets/mockData';
-import './shop.css';
+import './Shop.css';
 import { useLocation } from 'react-router-dom'; 
 
 const Shop = () => {

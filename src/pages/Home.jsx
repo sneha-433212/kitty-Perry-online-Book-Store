@@ -8,7 +8,7 @@ import { useDispatch, useSelector } from "react-redux";
 import ProductCard from "../components/ProductCard";
 import Homeshop from "./StatsAndTestimonials";
 import { useNavigate } from "react-router-dom";
-import "./homepage.css"; 
+import "./Homepage.css"; 
 
 const Home = () => {
   const dispatch = useDispatch();
